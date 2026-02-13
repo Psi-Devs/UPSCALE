@@ -1,0 +1,18 @@
+# Dependencies (user-downloaded)
+*.exe
+*.dll
+models/
+weights/
+*.bin
+*.param
+*.pth
+
+# Runtime-generated folders
+blocks/
+processedBlocks/
+blockNframes/
+blockN2x/
+
+# OS junk
+Thumbs.db
+.DS_Store
